@@ -85,14 +85,6 @@ I'm **Ali Berrehail**, a full-stack developer based in **Algeria** 🇩🇿. I t
 
 ---
 
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ali-berrehali/ali-berrehali/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
-</p>
-
----
-
 ### 🤝 Let's Connect
 
 <p>
