@@ -1,110 +1,87 @@
-<p align="center">
-  <img src="banner.svg" alt="Ali Berrehail — Full-Stack Developer" width="100%"/>
-</p>
+<a href="https://github.com/ali-berrehali">
+  <img src="assets/header.svg" alt="Ali Berrehail — full-stack developer from Algeria. A live neural network turns ideas, code, data and coffee into products, agents and systems." width="100%"/>
+</a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1200&color=D4AF37&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Flutter+%E2%80%A2+TypeScript+%E2%80%A2+React+Native;Building+AI-Powered+Mobile+%26+Web+Apps;From+Algeria+to+the+World" alt="Typing animation"/>
+  <img src="https://img.shields.io/github/followers/ali-berrehali?label=FOLLOWERS&style=flat-square&labelColor=05060D&color=1E1B4B&logo=github&logoColor=22D3EE" alt="Followers"/>
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/ali-berrehali?label=STARS&style=flat-square&labelColor=05060D&color=1E1B4B&logo=apachespark&logoColor=EC4899" alt="Stars"/>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=ali-berrehali&label=PROFILE%20VIEWS&style=flat-square&color=8B5CF6" alt="Profile views"/>
 </p>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/s-about-light.svg"/>
+  <img src="assets/s-about.svg" alt="[01] About" width="100%"/>
+</picture>
+
+I'm **Ali**, a full-stack developer based in **Algeria**. I build products end to end, from mobile apps that feel native to solid backends and AI-powered experiences, and I care about the parts people never see: offline sync, edge cases and accessibility.
+
+<img src="assets/model-card.svg" alt="Model card — ali-berrehali/fullstack-dev-v26. Architecture: human, full-stack, ships end to end. Base: Algeria (UTC+1), working worldwide. Fine-tuned on POS, commerce, fitness and AI products. Currently training: Vexia, an AI-native agentic assistant. Available for remote roles, freelance and collaborations." width="100%"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/s-stack-light.svg"/>
+  <img src="assets/s-stack.svg" alt="[02] Training" width="100%"/>
+</picture>
+
+<img src="assets/training.svg" alt="Training log — mobile: Flutter, Dart, React Native. Web: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Python, MongoDB, Firebase. AI agents: LLMs, tool use, guardrails, voice. Hardware: ESP32, LiDAR SLAM, radar, IoT. Craft: Docker, Git, Figma, Three.js." width="100%"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/s-work-light.svg"/>
+  <img src="assets/s-work.svg" alt="[03] Deployed models" width="100%"/>
+</picture>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ali-berrehali&color=d4af37&style=flat-square" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/ali-berrehali?label=Followers&style=flat-square&color=d4af37" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/ali-berrehali?label=Stars&style=flat-square&color=F59E0B" alt="Stars"/>
-  <img src="https://img.shields.io/badge/Focus-Mobile+%26+AI-D4AF37?style=flat-square" alt="Focus"/>
+  <a href="https://github.com/ali-berrehali/vexia"><img src="assets/card-vexia.svg" alt="Vexia — AI-native agentic assistant" width="49%"/></a>
+  <a href="https://github.com/ali-berrehali/tajir-pos"><img src="assets/card-tajir-pos.svg" alt="Tajir POS — offline-first mobile point of sale" width="49%"/></a>
+  <a href="https://github.com/ali-berrehali/fitness-mvp"><img src="assets/card-fitness-mvp.svg" alt="Fitness MVP — AI workout and meal plans" width="49%"/></a>
+  <a href="https://github.com/ali-berrehali/radarmapper"><img src="assets/card-radarmapper.svg" alt="RadarMapper — LiDAR SLAM on ESP32-S3" width="49%"/></a>
+  <a href="https://github.com/ali-berrehali/nuvora"><img src="assets/card-nuvora.svg" alt="Nuvora — commerce, reimagined" width="49%"/></a>
+  <a href="https://github.com/ali-berrehali/prism"><img src="assets/card-prism.svg" alt="Prism — a design system that ships as a product" width="49%"/></a>
 </p>
 
----
+<p align="center"><sub>
+  Also: <a href="https://github.com/ali-berrehali/vantage"><b>Vantage</b></a>, an AI-powered B2B SaaS dashboard &nbsp;·&nbsp;
+  <a href="https://github.com/ali-berrehali/the-speedy-spoon"><b>The Speedy Spoon</b></a>, a quick &amp; healthy recipes blog &nbsp;·&nbsp;
+  <a href="https://github.com/ali-berrehali?tab=repositories">all repositories →</a>
+</sub></p>
 
-### 👋 About Me
+<br/>
 
-<img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="300" alt="Coding"/>
-
-I'm **Ali Berrehail**, a full-stack developer based in **Algeria** 🇩🇿. I turn ideas into real products — from polished mobile apps to solid backends and AI-powered experiences.
-
-- 📱 **Mobile first** — Flutter & React Native apps that feel native, work offline, and ship to real users
-- 🤖 **AI-powered** — I build apps with AI at the core: assistants, workout & meal plans, visual search
-- 🛒 **Real products** — POS & billing, e-commerce, family budgets — software people use every day
-- 🌍 **Trilingual** — Arabic (native), French, English
-- 🚀 **Currently building** — [Vexia](https://github.com/ali-berrehali/vexia), an AI-native agentic assistant
-
-| 📱 Mobile | 🌐 Web | 🤖 AI & Hardware |
-|---|---|---|
-| Flutter · Dart · React Native | React · Next.js · TypeScript | AI Agents · LLMs · ESP32 |
-| Offline-first · Barcode · Bluetooth printing | Three.js · Tailwind · Node.js | LiDAR SLAM · Radar · IoT |
-
----
-
-### 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-</p>
-
----
-
-### 🔥 Featured Projects
-
-| Project | What it is |
-|---|---|
-| [**Vexia**](https://github.com/ali-berrehali/vexia) ✨ | AI-native agentic assistant — conversations, tools, guardrails, voice, generative UI |
-| [**Tajir POS**](https://github.com/ali-berrehali/tajir-pos) 🧾 | Offline-first mobile point of sale (Flutter) — barcode, Bluetooth thermal printing, inventory |
-| [**Fitness MVP**](https://github.com/ali-berrehali/fitness-mvp) 💪 | AI fitness app — Flutter + Node.js API, AI workout & meal plans (EN/AR) |
-| [**RadarMapper**](https://github.com/ali-berrehali/radarmapper) 📡 | 2D LiDAR SLAM on ESP32-S3 + LD19 + RD-03D — maps, radar targets, alert zones |
-| [**Nuvora**](https://github.com/ali-berrehali/nuvora) 🛍️ | Commerce, reimagined — visual search, cash on delivery, WhatsApp orders, POS mode |
-| [**Prism**](https://github.com/ali-berrehali/prism) 🧩 | A design system that ships as a product — tokens, Storybook, themes, WCAG 2.2 AA |
-| [**Vantage**](https://github.com/ali-berrehali/vantage) 📊 | AI-powered B2B SaaS dashboard — revenue analytics, projects, team, AI assistant |
-| [**The Speedy Spoon**](https://github.com/ali-berrehali/the-speedy-spoon) 🍽️ | Quick & healthy dinner recipes blog |
-
----
-
-### 📊 GitHub Stats
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/s-activity-light.svg"/>
+  <img src="assets/s-activity.svg" alt="[04] Activity" width="100%"/>
+</picture>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/ali-berrehali?label=Followers&style=for-the-badge&color=d4af37" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/ali-berrehali?label=Total%20Stars&style=for-the-badge&color=F59E0B" alt="Total stars"/>
-  <img src="https://img.shields.io/badge/Public%20Repos-60%2B-D4AF37?style=for-the-badge" alt="Public repos"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ali-berrehali&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=ali-berrehali&background=0A0C18&border=1C2140&stroke=1C2140&ring=22D3EE&fire=EC4899&currStreakNum=E6F1FF&sideNums=E6F1FF&currStreakLabel=22D3EE&sideLabels=8A94B8&dates=4B5478&border_radius=18" alt="Contribution streak" width="100%"/>
 </p>
 
-> 🏆 **Achievements:** Pull Shark ×2 · YOLO — 264 contributions in the last year
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ali-berrehali/ali-berrehali/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ali-berrehali/ali-berrehali/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/ali-berrehali/ali-berrehali/output/snake-dark.svg" alt="A neon snake eating my contribution graph" width="100%"/>
+</picture>
 
----
+<br/>
 
-### 📈 Contribution Chart
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/FFD700/ali-berrehali" alt="Contribution chart" width="100%"/>
-</p>
-
----
-
-### 🤝 Let's Connect
-
-<p>
-  <a href="https://github.com/ali-berrehali" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:a.ecommerce@outlook.fr"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://marketflux.food/" target="_blank"><img src="https://img.shields.io/badge/MARKETFLUX-000000?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" alt="MARKETFLUX"/></a>
-</p>
-
-<p align="center"><i>⭐ Star a repo if you like it — and let's build something great together.</i></p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/s-contact-light.svg"/>
+  <img src="assets/s-contact.svg" alt="[05] Connect" width="100%"/>
+</picture>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,100:000000&height=120&section=footer" alt="Gold wave" width="100%"/>
+  <a href="mailto:a.ecommerce@outlook.fr"><img src="https://img.shields.io/badge/EMAIL-a.ecommerce%40outlook.fr-1E1B4B?style=for-the-badge&labelColor=05060D&color=1E1B4B&logoColor=22D3EE&logo=maildotru" alt="Email"/></a>
+  &nbsp;
+  <a href="https://marketflux.food/"><img src="https://img.shields.io/badge/WEBSITE-marketflux.food-1E1B4B?style=for-the-badge&labelColor=05060D&color=1E1B4B&logoColor=22D3EE&logo=googlechrome" alt="MARKETFLUX"/></a>
+  &nbsp;
+  <a href="https://github.com/ali-berrehali"><img src="https://img.shields.io/badge/GITHUB-ali--berrehali-1E1B4B?style=for-the-badge&labelColor=05060D&color=1E1B4B&logoColor=22D3EE&logo=github" alt="GitHub"/></a>
 </p>
+
+<img src="assets/footer.svg" alt="Let's build something intelligent." width="100%"/>
