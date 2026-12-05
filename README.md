@@ -17,6 +17,8 @@
 
 ### 👋 About Me
 
+<img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="300" alt="Coding"/>
+
 I'm **Ali Berrehail**, a full-stack developer based in **Algeria** 🇩🇿. I turn ideas into real products — from polished mobile apps to solid backends and AI-powered experiences.
 
 - 📱 **Mobile first** — Flutter & React Native apps that feel native, work offline, and ship to real users
@@ -85,6 +87,14 @@ I'm **Ali Berrehail**, a full-stack developer based in **Algeria** 🇩🇿. I t
 
 ---
 
+### 📈 Contribution Chart
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/FFD700/ali-berrehali" alt="Contribution chart" width="100%"/>
+</p>
+
+---
+
 ### 🤝 Let's Connect
 
 <p>
@@ -94,3 +104,7 @@ I'm **Ali Berrehail**, a full-stack developer based in **Algeria** 🇩🇿. I t
 </p>
 
 <p align="center"><i>⭐ Star a repo if you like it — and let's build something great together.</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,100:000000&height=120&section=footer" alt="Gold wave" width="100%"/>
+</p>
