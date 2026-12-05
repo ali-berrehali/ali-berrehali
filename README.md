@@ -1,87 +1,48 @@
 <a href="https://github.com/ali-berrehali">
-  <img src="assets/header.svg" alt="Ali Berrehail — full-stack developer from Algeria. A live neural network turns ideas, code, data and coffee into products, agents and systems." width="100%"/>
+  <img src="assets/hero.svg" width="100%" alt="Ali Berrehail, full-stack developer in Algeria. Beside the name, a neural network: a violet core node connected to six clusters labelled mobile, web, agents, edge, data and services, with signals travelling along the connections. Now building: Vexia, an AI-native agentic assistant."/>
 </a>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/ali-berrehali?label=FOLLOWERS&style=flat-square&labelColor=05060D&color=1E1B4B&logo=github&logoColor=22D3EE" alt="Followers"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/ali-berrehali?label=STARS&style=flat-square&labelColor=05060D&color=1E1B4B&logo=apachespark&logoColor=EC4899" alt="Stars"/>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=ali-berrehali&label=PROFILE%20VIEWS&style=flat-square&color=8B5CF6" alt="Profile views"/>
-</p>
+<br/>
+
+<img src="assets/identity.svg" width="100%" alt="Identity. Status: open to remote work. Base: Algeria, UTC+1, working worldwide. Focus: mobile, web and AI, plus connected hardware. Now building: Vexia, an AI-native agentic assistant. Languages: French, English. Approach: offline-first software that ships to real users. Builds for everyday use: POS, commerce, fitness and budgets."/>
+
+I turn ideas into real products, from polished mobile apps to solid backends and AI-powered experiences. Most of what I build is software people use every day: point of sale and billing, commerce, fitness, family budgets. My current focus is putting AI at the core of products (assistants, agents, visual search) and building hardware that senses the world with ESP32, LiDAR and radar.
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/s-about-light.svg"/>
-  <img src="assets/s-about.svg" alt="[01] About" width="100%"/>
-</picture>
+<img src="assets/architecture.svg" width="100%" alt="Architecture: how the stack connects. Interface: Flutter, React Native, React, Next.js, Three.js, Tailwind CSS. Core: Dart, TypeScript, Node.js, Python. Intelligence: AI agents, tools and guardrails, voice, generative UI. Data: MongoDB, Firebase. Edge: ESP32-S3, LiDAR SLAM, radar, IoT. Tooling: Docker, Git, Figma, barcode scanning, Bluetooth thermal printing."/>
 
-I'm **Ali**, a full-stack developer based in **Algeria**. I build products end to end, from mobile apps that feel native to solid backends and AI-powered experiences, and I care about the parts people never see: offline sync, edge cases and accessibility.
+<details>
+<summary><sub>Stack as text</sub></summary>
+<br/>
 
-<img src="assets/model-card.svg" alt="Model card — ali-berrehali/fullstack-dev-v26. Architecture: human, full-stack, ships end to end. Base: Algeria (UTC+1), working worldwide. Fine-tuned on POS, commerce, fitness and AI products. Currently training: Vexia, an AI-native agentic assistant. Available for remote roles, freelance and collaborations." width="100%"/>
+**Interface** — Flutter, React Native, React, Next.js, Three.js, Tailwind CSS<br/>
+**Core** — Dart, TypeScript, Node.js, Python<br/>
+**Intelligence** — AI agents, tools &amp; guardrails, voice, generative UI<br/>
+**Data** — MongoDB, Firebase<br/>
+**Edge** — ESP32-S3, LiDAR SLAM, radar, IoT<br/>
+**Tooling** — Docker, Git, Figma, barcode scanning, Bluetooth thermal printing
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/s-stack-light.svg"/>
-  <img src="assets/s-stack.svg" alt="[02] Training" width="100%"/>
-</picture>
-
-<img src="assets/training.svg" alt="Training log — mobile: Flutter, Dart, React Native. Web: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Python, MongoDB, Firebase. AI agents: LLMs, tool use, guardrails, voice. Hardware: ESP32, LiDAR SLAM, radar, IoT. Craft: Docker, Git, Figma, Three.js." width="100%"/>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/s-work-light.svg"/>
-  <img src="assets/s-work.svg" alt="[03] Deployed models" width="100%"/>
-</picture>
-
-<p align="center">
-  <a href="https://github.com/ali-berrehali/vexia"><img src="assets/card-vexia.svg" alt="Vexia — AI-native agentic assistant" width="49%"/></a>
-  <a href="https://github.com/ali-berrehali/tajir-pos"><img src="assets/card-tajir-pos.svg" alt="Tajir POS — offline-first mobile point of sale" width="49%"/></a>
-  <a href="https://github.com/ali-berrehali/fitness-mvp"><img src="assets/card-fitness-mvp.svg" alt="Fitness MVP — AI workout and meal plans" width="49%"/></a>
-  <a href="https://github.com/ali-berrehali/radarmapper"><img src="assets/card-radarmapper.svg" alt="RadarMapper — LiDAR SLAM on ESP32-S3" width="49%"/></a>
-  <a href="https://github.com/ali-berrehali/nuvora"><img src="assets/card-nuvora.svg" alt="Nuvora — commerce, reimagined" width="49%"/></a>
-  <a href="https://github.com/ali-berrehali/prism"><img src="assets/card-prism.svg" alt="Prism — a design system that ships as a product" width="49%"/></a>
-</p>
-
-<p align="center"><sub>
-  Also: <a href="https://github.com/ali-berrehali/vantage"><b>Vantage</b></a>, an AI-powered B2B SaaS dashboard &nbsp;·&nbsp;
-  <a href="https://github.com/ali-berrehali/the-speedy-spoon"><b>The Speedy Spoon</b></a>, a quick &amp; healthy recipes blog &nbsp;·&nbsp;
-  <a href="https://github.com/ali-berrehali?tab=repositories">all repositories →</a>
-</sub></p>
+</details>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/s-activity-light.svg"/>
-  <img src="assets/s-activity.svg" alt="[04] Activity" width="100%"/>
-</picture>
+<img src="assets/projects.svg" width="100%" alt="Selected work, drawn as a constellation around a central node: Vexia (AI agents, in progress), Tajir POS (mobile retail), Fitness MVP (mobile and AI), Prism (design system), RadarMapper (hardware and SLAM), Nuvora (commerce), plus Vantage (SaaS and AI) and The Speedy Spoon (content)."/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ali-berrehali&background=0A0C18&border=1C2140&stroke=1C2140&ring=22D3EE&fire=EC4899&currStreakNum=E6F1FF&sideNums=E6F1FF&currStreakLabel=22D3EE&sideLabels=8A94B8&dates=4B5478&border_radius=18" alt="Contribution streak" width="100%"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ali-berrehali/ali-berrehali/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ali-berrehali/ali-berrehali/output/snake-light.svg"/>
-  <img src="https://raw.githubusercontent.com/ali-berrehali/ali-berrehali/output/snake-dark.svg" alt="A neon snake eating my contribution graph" width="100%"/>
-</picture>
+- **[Vexia](https://github.com/ali-berrehali/vexia)** · *in progress* — AI-native agentic assistant: conversations, tools, guardrails, voice and generative UI.
+- **[Tajir POS](https://github.com/ali-berrehali/tajir-pos)** — offline-first mobile point of sale in Flutter, with barcode scanning, Bluetooth thermal printing and inventory.
+- **[Fitness MVP](https://github.com/ali-berrehali/fitness-mvp)** — AI workout and meal plans; Flutter app with a Node.js API.
+- **[RadarMapper](https://github.com/ali-berrehali/radarmapper)** — 2D LiDAR SLAM on ESP32-S3 with LD19 and RD-03D: maps, radar targets and alert zones.
+- **[Nuvora](https://github.com/ali-berrehali/nuvora)** — commerce, reimagined: visual search, cash on delivery, WhatsApp orders and a POS mode.
+- **[Prism](https://github.com/ali-berrehali/prism)** — a design system that ships as a product: tokens, Storybook, themes and WCAG 2.2 AA.
+- **[Vantage](https://github.com/ali-berrehali/vantage)** — AI-powered B2B SaaS dashboard: revenue analytics, projects, team and an AI assistant.
+- **[The Speedy Spoon](https://github.com/ali-berrehali/the-speedy-spoon)** — a blog of quick and healthy dinner recipes.
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/s-contact-light.svg"/>
-  <img src="assets/s-contact.svg" alt="[05] Connect" width="100%"/>
-</picture>
-
 <p align="center">
-  <a href="mailto:a.ecommerce@outlook.fr"><img src="https://img.shields.io/badge/EMAIL-a.ecommerce%40outlook.fr-1E1B4B?style=for-the-badge&labelColor=05060D&color=1E1B4B&logoColor=22D3EE&logo=maildotru" alt="Email"/></a>
-  &nbsp;
-  <a href="https://marketflux.food/"><img src="https://img.shields.io/badge/WEBSITE-marketflux.food-1E1B4B?style=for-the-badge&labelColor=05060D&color=1E1B4B&logoColor=22D3EE&logo=googlechrome" alt="MARKETFLUX"/></a>
-  &nbsp;
-  <a href="https://github.com/ali-berrehali"><img src="https://img.shields.io/badge/GITHUB-ali--berrehali-1E1B4B?style=for-the-badge&labelColor=05060D&color=1E1B4B&logoColor=22D3EE&logo=github" alt="GitHub"/></a>
+  <b>Open to remote work and collaborations.</b><br/>
+  <a href="mailto:a.ecommerce@outlook.fr">a.ecommerce@outlook.fr</a> &nbsp;·&nbsp; <a href="https://marketflux.food/">marketflux.food</a>
 </p>
 
-<img src="assets/footer.svg" alt="Let's build something intelligent." width="100%"/>
+<img src="assets/footer.svg" width="100%" alt="Let's build something that thinks. Ali Berrehail, Algeria, 2026."/>
